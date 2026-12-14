@@ -1,0 +1,17 @@
+ENLAZA · QUÉ ES INVENTADO, ESTIMADO Y REAL
+
+INVENTADO / SIMULADO
+- Precios: salen de una fórmula por km con una variación aleatoria por tren (server/fares.ts). Las tarifas Básico, Elige y Prémium y sus condiciones también son inventadas.
+- Plazas, pago y billete con QR: no tienen validez real.
+- Comparación con la venta actual: se simula buscando sin Cercanías. La única excepción es Gandia → Tortosa, que se consultó a mano el 13/12.
+
+ESTIMADO
+- Previsión de viajeros 2026–2030 (diapositiva 6): estimación del equipo con escenarios bajo y alto: 547 M viajeros (+1,8 %) y +6 % de ingresos por billetes en 2030.
+- «93 % del valor viene de AVE y larga distancia»: cálculo nuestro a partir de datos del INE y la CNMC.
+- CO₂: factores medios del MITECO por km; es una aproximación, no una medición del viaje.
+- Motor de rutas (~200 ms): medida vista en nuestras pruebas, no un dato de rendimiento garantizado.
+
+REAL
+- Datos de viaje: horarios (GTFS), tiempo real (retrasos, cancelaciones y vías) y trayectos a pie, en transporte público o en coche medidos con Google.
+- Reglas oficiales: Combinado Cercanías y transbordos mínimos.
+- Datos citados en el pitch: récord de 537 M, caída del −6,8 %, 62 % de cuota en alta velocidad y +15 % de Trainline.

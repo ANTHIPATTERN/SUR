@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Enlaza · mockup</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap">
+<style>
+  :root {
+    --paper: #f4f2ec; --paper-2: #ebe8df; --ink: #0e1719; --ink-2: #44535a; --ink-3: #6a777b;
+    --hair: #d9d4c8; --petrol: #0c4f57; --petrol-50: #e9f1f0; --coral: #e5583a; --mint-ink: #0a6f54;
+    --font: "Geist", system-ui, sans-serif; --mono: "Geist Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #888; font-family: var(--font); color: var(--ink); }
+  .slide {
+    width: 2304px; height: 960px; background: var(--paper); position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 560px 1fr; gap: 56px; padding: 64px 80px 56px;
+    margin: 0 auto 40px;
+  }
+  .side { display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 14px; font-weight: 650; font-size: 30px; letter-spacing: -.01em; }
+  .brand svg { width: 44px; height: 44px; }
+  .kicker { margin-top: 64px; font-family: var(--mono); font-size: 20px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  h1 { margin-top: 18px; font-size: 68px; line-height: 1.02; letter-spacing: -.035em; font-weight: 650; }
+  h1 em { font-style: normal; color: var(--petrol); }
+  .lead { margin-top: 26px; font-size: 25px; line-height: 1.42; color: var(--ink-2); }
+  .foot { margin-top: auto; font-family: var(--mono); font-size: 16px; color: var(--ink-3); line-height: 1.6; }
+  .foot b { color: var(--ink-2); font-weight: 500; }
+
+  .phones { display: flex; align-items: flex-start; justify-content: flex-end; gap: 44px; }
+  .step { display: flex; flex-direction: column; gap: 18px; width: var(--w, 330px); }
+  .phone {
+    width: 100%; aspect-ratio: 390 / 844; border-radius: 46px; padding: 11px; background: #11191b;
+    box-shadow: 0 2px 6px rgba(14,23,25,.08), 0 40px 70px -30px rgba(14,23,25,.45);
+  }
+  .phone img { width: 100%; height: 100%; display: block; border-radius: 36px; object-fit: cover; object-position: top; }
+  .cap { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: baseline; }
+  .n { font-family: var(--mono); font-size: 19px; color: var(--coral); font-weight: 600; }
+  .t { font-size: 24px; font-weight: 620; letter-spacing: -.01em; }
+  .d { grid-column: 2; margin-top: 4px; font-size: 18px; line-height: 1.38; color: var(--ink-2); }
+
+  /* portada del recorrido completo: 7 pantallas pequeñas */
+  .overview { grid-template-columns: 470px 1fr; gap: 40px; }
+  .overview h1 { font-size: 60px; }
+  .overview .phones { gap: 22px; align-self: center; }
+  .overview .step { --w: 212px; gap: 14px; }
+  .overview .phone { border-radius: 30px; padding: 7px; }
+  .overview .phone img { border-radius: 24px; }
+  .overview .t { font-size: 19px; }
+  .overview .n { font-size: 16px; }
+  .overview .d { font-size: 15px; }
+  .arrow { align-self: center; margin-top: -120px; color: var(--hair); font-size: 30px; }
+
+  .tag { display: inline-block; margin-top: 30px; padding: 10px 16px; border-radius: 999px; background: var(--petrol-50); color: var(--petrol); font-size: 19px; font-weight: 560; }
+  .tag.sim { background: #fff1d2; color: #8a5300; }
+  @media print { body { background: none; } .slide { margin: 0; page-break-after: always; } @page { size: 2304px 960px; margin: 0; } }
+</style>
+</head>
+<body>
+
+<!-- 1 · Recorrido completo -->
+<section class="slide overview">
+  <div class="side">
+    <div class="brand"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0c4f57"/><path d="M9 21a5 5 0 0 1 0-10h6M23 11a5 5 0 0 1 0 10h-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Enlaza</div>
+    <p class="kicker">Mockup · recorrido completo</p>
+    <h1>De una dirección a otra, <em>en un solo billete.</em></h1>
+    <p class="lead">Lucía va del Museo del Prado a la Ciudad de las Artes de València. Busca una vez, ve el Cercanías y el AVE juntos y compra un único billete con el Cercanías incluido.</p>
+    <p class="foot"><b>Pantallas reales del prototipo funcional (M3).</b><br>Horarios: GTFS de datos abiertos de Renfe (CC BY 4.0).<br>Precios, pago y billete: simulados.</p>
+  </div>
+  <div class="phones">
+    <div class="step"><div class="phone"><img src="pantallas/01-portada.png" alt=""></div><div class="cap"><span class="n">01</span><span class="t">Buscar</span><span class="d">Dirección a dirección, no estación a estación.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/02-resultados.png" alt=""></div><div class="cap"><span class="n">02</span><span class="t">Comparar</span><span class="d">Cercanías y larga distancia en la misma lista.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/03-detalle.png" alt=""></div><div class="cap"><span class="n">03</span><span class="t">Entender</span><span class="d">Puerta a puerta, transbordo y CO₂.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/04-tarifa.png" alt=""></div><div class="cap"><span class="n">04</span><span class="t">Tarifa</span><span class="d">Con el Combinado Cercanías aplicado.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/05-viajero.png" alt=""></div><div class="cap"><span class="n">05</span><span class="t">Viajero</span><span class="d">Un solo formulario.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/06-pago.png" alt=""></div><div class="cap"><span class="n">06</span><span class="t">Pago</span><span class="d">Un solo pago.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/07-billete.png" alt=""></div><div class="cap"><span class="n">07</span><span class="t">Billete</span><span class="d">Un QR para todo el viaje.</span></div></div>
+  </div>
+</section>
+
+<!-- 2 · Buscar y comparar -->
+<section class="slide">
+  <div class="side">
+    <div class="brand"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0c4f57"/><path d="M9 21a5 5 0 0 1 0-10h6M23 11a5 5 0 0 1 0 10h-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Enlaza</div>
+    <p class="kicker">01 – 02 · Buscar y comparar</p>
+    <h1>Una búsqueda.<br><em>Todos los trenes.</em></h1>
+    <p class="lead">AVE, Avlo, Avant, Alvia, Intercity, Regional y Cercanías en la misma lista, con el coche como referencia. Aparecen conexiones que la venta actual no ofrece, como Gandia → Tortosa.</p>
+    <span class="tag">Gandia → Tortosa: 0 viajes hoy · 5 en Enlaza</span>
+    <p class="foot"><b>Pantallas reales del prototipo.</b> La comparación con la venta actual es simulada, salvo Gandia → Tortosa, consultada a mano el 13/12.</p>
+  </div>
+  <div class="phones">
+    <div class="step"><div class="phone"><img src="pantallas/01-portada.png" alt=""></div><div class="cap"><span class="n">01</span><span class="t">Origen y destino libres</span><span class="d">Una dirección, un museo o una estación.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/02-resultados.png" alt=""></div><div class="cap"><span class="n">02</span><span class="t">Resultados puerta a puerta</span><span class="d">Hora, precio, transbordos y CO₂ frente al coche.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/08-gandia-tortosa.png" alt=""></div><div class="cap"><span class="n">02b</span><span class="t">El viaje que hoy no existe</span><span class="d">Cercanías C1 + Regional, con transbordo en València Nord.</span></div></div>
+  </div>
+</section>
+
+<!-- 3 · Entender el viaje -->
+<section class="slide">
+  <div class="side">
+    <div class="brand"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0c4f57"/><path d="M9 21a5 5 0 0 1 0-10h6M23 11a5 5 0 0 1 0 10h-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Enlaza</div>
+    <p class="kicker">03 · Entender el viaje</p>
+    <h1>El Cercanías,<br><em>gratis con tu AVE.</em></h1>
+    <p class="lead">El detalle explica todo el viaje: el paseo hasta la estación, el C4 hasta Chamartín, 23 minutos para el transbordo, el AVE y el tranvía final. El Combinado Cercanías se aplica solo.</p>
+    <span class="tag">Combinado Cercanías incluido</span>
+    <p class="foot"><b>Reglas reales:</b> transbordo mínimo según el tipo de tren y Combinado Cercanías según la normativa publicada.</p>
+  </div>
+  <div class="phones">
+    <div class="step"><div class="phone"><img src="pantallas/03-detalle.png" alt=""></div><div class="cap"><span class="n">03</span><span class="t">Resumen del viaje</span><span class="d">3 h 29 min puerta a puerta · 2 trenes · 1,3 kg CO₂.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/03c-pasoapaso.png" alt=""></div><div class="cap"><span class="n">03b</span><span class="t">Frente a la venta actual</span><span class="d">Hoy habría que buscar y pagar el Cercanías aparte.</span></div></div>
+    <div class="step"><div class="phone"><img src="pantallas/03d-transbordo.png" alt=""></div><div class="cap"><span class="n">03c</span><span class="t">Paso a paso</span><span class="d">C4 con el Combinado y 23 min para cambiar al AVE.</span></div></div>
+  </div>
+</section>
+
+<!-- 4 · Comprar -->
+<section class="slide">
+  <div class="side">
+    <div class="brand"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0c4f57"/><path d="M9 21a5 5 0 0 1 0-10h6M23 11a5 5 0 0 1 0 10h-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Enlaza</div>
+    <p class="kicker">04 – 07 · Comprar</p>
+    <h1>Un pago.<br><em>Un billete.</em></h1>
+    <p class="lead">Tarifa, datos del viajero y pago en tres pasos. El billete reúne el Cercanías y el AVE con un solo localizador y un solo QR.</p>
+    <span class="tag sim">Compra simulada · billete sin validez</span>
+    <p class="foot"><b>Simulado:</b> precios, plazas, pago y billete.<br>Real: horarios, trenes y reglas de transbordo.</p>
+  </div>
+  <div class="phones">
+    <div class="step" style="--w:330px"><div class="phone"><img src="pantallas/04-tarifa.png" alt=""></div><div class="cap"><span class="n">04</span><span class="t">Tarifa</span><span class="d">Básico, Elige o Prémium.</span></div></div>
+    <div class="step" style="--w:330px"><div class="phone"><img src="pantallas/05-viajero.png" alt=""></div><div class="cap"><span class="n">05</span><span class="t">Viajero</span><span class="d">Nombre, documento y email.</span></div></div>
+    <div class="step" style="--w:330px"><div class="phone"><img src="pantallas/06-pago.png" alt=""></div><div class="cap"><span class="n">06</span><span class="t">Pago</span><span class="d">Un solo cobro para todo el viaje.</span></div></div>
+    <div class="step" style="--w:330px"><div class="phone"><img src="pantallas/07b-billete-tramos.png" alt=""></div><div class="cap"><span class="n">07</span><span class="t">Billete</span><span class="d">Cercanías C4 + AVE en un localizador.</span></div></div>
+  </div>
+</section>
+
+</body>
+</html>
