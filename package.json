@@ -1,0 +1,13 @@
+{
+  "name": "enlaza",
+  "private": true,
+  "type": "module",
+  "description": "Buscador ferroviario puerta a puerta (prototipo de hackathon). Cero dependencias.",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "start": "node server/node.ts",
+    "build-data": "node scripts/build-gtfs.mjs --no-shapes && node scripts/export-json.ts",
+    "export-data": "node scripts/export-json.ts",
+    "deploy": "wrangler deploy"
+  }
+}

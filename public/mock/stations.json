@@ -1,0 +1,74 @@
+[
+  {
+    "id": "station:35609",
+    "label": "Pinto",
+    "sub": "Cercanías Madrid",
+    "kind": "station"
+  },
+  {
+    "id": "station:10100",
+    "label": "Pinar de las Rozas",
+    "sub": "Cercanías Madrid",
+    "kind": "station"
+  },
+  {
+    "id": "station:60000",
+    "label": "Madrid Puerta de Atocha",
+    "sub": "AVE · Larga Distancia",
+    "kind": "station"
+  },
+  {
+    "id": "station:18000",
+    "label": "Madrid Atocha Cercanías",
+    "sub": "Cercanías Madrid",
+    "kind": "station"
+  },
+  {
+    "id": "station:17000",
+    "label": "Madrid Chamartín-Clara Campoamor",
+    "sub": "AVE · Cercanías Madrid",
+    "kind": "station"
+  },
+  {
+    "id": "station:03216",
+    "label": "València Joaquín Sorolla",
+    "sub": "AVE · Larga Distancia",
+    "kind": "station"
+  },
+  {
+    "id": "station:65000",
+    "label": "València Nord",
+    "sub": "Cercanías València · Media Distancia",
+    "kind": "station"
+  },
+  {
+    "id": "station:65311",
+    "label": "Albuixech",
+    "sub": "Cercanías València",
+    "kind": "station"
+  },
+  {
+    "id": "station:69110",
+    "label": "Gandia",
+    "sub": "Cercanías València",
+    "kind": "station"
+  },
+  {
+    "id": "station:65402",
+    "label": "Tortosa",
+    "sub": "Media Distancia",
+    "kind": "station"
+  },
+  {
+    "id": "station:71801",
+    "label": "Barcelona Sants",
+    "sub": "AVE · Rodalies",
+    "kind": "station"
+  },
+  {
+    "id": "station:51003",
+    "label": "Sevilla Santa Justa",
+    "sub": "AVE · Cercanías Sevilla",
+    "kind": "station"
+  }
+]

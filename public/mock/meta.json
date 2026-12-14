@@ -1,0 +1,33 @@
+{
+  "name": "Enlaza",
+  "today": "2026-12-14",
+  "now": "10:42",
+  "dateMin": "2026-12-13",
+  "dateMax": "2027-01-10",
+  "builtAt": "2026-12-14T09:41:06Z",
+  "maps": true,
+  "examples": [
+    {
+      "label": "Plaza de la Constitución, Pinto → Ayuntamiento de Albuixech",
+      "from": {
+        "id": "place:ChIJmockPinto",
+        "label": "Plaza de la Constitución, Pinto"
+      },
+      "to": {
+        "id": "place:ChIJmockAlbuixech",
+        "label": "Ayuntamiento de Albuixech"
+      }
+    },
+    {
+      "label": "Gandia → Tortosa",
+      "from": {
+        "id": "station:69110",
+        "label": "Gandia"
+      },
+      "to": {
+        "id": "station:65402",
+        "label": "Tortosa"
+      }
+    }
+  ]
+}

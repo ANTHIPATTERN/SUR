@@ -1,0 +1,1369 @@
+{
+  "query": {
+    "from": {
+      "label": "Plaza de la Constitución, Pinto",
+      "kind": "place",
+      "lat": 40.2416,
+      "lon": -3.6995
+    },
+    "to": {
+      "label": "Ayuntamiento de Albuixech",
+      "kind": "place",
+      "lat": 39.5436,
+      "lon": -0.3234
+    },
+    "date": "2026-12-14",
+    "time": null,
+    "isToday": true,
+    "accessible": false
+  },
+  "car": {
+    "minutes": 216,
+    "km": 366,
+    "co2kg": 36.3,
+    "text": "3 h 36 min · 366 km · 36,3 kg CO₂"
+  },
+  "today": {
+    "kind": "simulated",
+    "count": 0,
+    "text": "Hoy en venta sin Cercanías: 0 viajes puerta a puerta (simulación con nuestros horarios). Aquí: 6."
+  },
+  "realtime": {
+    "used": true,
+    "at": "10:42:05",
+    "stale": false,
+    "error": null
+  },
+  "nextTime": "10:42",
+  "journeys": [
+    {
+      "id": "j1",
+      "dep": "06:12",
+      "arr": "09:46",
+      "depDate": "2026-12-14",
+      "arrDate": "2026-12-14",
+      "durationMin": 214,
+      "durationText": "3 h 34 min",
+      "trains": 3,
+      "transfers": 2,
+      "hasBus": false,
+      "accessible": true,
+      "status": "ok",
+      "statusText": "En hora",
+      "bookable": true,
+      "km": 333,
+      "co2kg": 1.3,
+      "co2Text": "1,3 kg",
+      "carCo2kg": 36.3,
+      "co2SavedPct": 96,
+      "priceFrom": 41.25,
+      "combinado": {
+        "applies": true,
+        "text": "Combinado Cercanías incluido: el Cercanías va gratis con tu AVE."
+      },
+      "fares": [
+        {
+          "id": "basico",
+          "label": "Básico",
+          "total": 41.25,
+          "conditions": "Sin cambios ni anulaciones. Asiento asignado. Equipaje: 1 maleta y bulto de mano.",
+          "lines": [
+            {
+              "label": "AVE 5051 Puerta de Atocha → València",
+              "amount": 41.25
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "elige",
+          "label": "Elige",
+          "total": 55.69,
+          "conditions": "Cambio 10 €. Anulación con 30 % de gastos. Elección de asiento.",
+          "lines": [
+            {
+              "label": "AVE 5051 Puerta de Atocha → València",
+              "amount": 55.69
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "premium",
+          "label": "Prémium",
+          "total": 94.87,
+          "conditions": "Cambios y anulación gratis. Asiento en clase Prémium, acceso a sala y comida a bordo.",
+          "lines": [
+            {
+              "label": "AVE 5051 Puerta de Atocha → València",
+              "amount": 94.87
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        }
+      ],
+      "punctuality": [
+        "AVE 5051: 50 % si llega ≥60 min tarde, 100 % si >90 min (orientativo)."
+      ],
+      "todayText": "Hoy: el Cercanías no sale en el buscador de venta; tendrías que comprar 3 billetes por separado.",
+      "legs": [
+        {
+          "kind": "access",
+          "mode": "WALK",
+          "from": "Plaza de la Constitución, Pinto",
+          "to": "Pinto",
+          "dep": "06:12",
+          "arr": "06:24",
+          "minutes": 12,
+          "km": 0.9,
+          "lines": [],
+          "text": "12 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Plaza%20de%20la%20Constituci%C3%B3n%2C%20Pinto%2C%20Pinto&destination=Estaci%C3%B3n%20de%20Pinto&travelmode=walking",
+          "co2kg": 0,
+          "bikeAlt": null
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#D9822B",
+          "train": "25432",
+          "label": "Cercanías C3 · 25432",
+          "isBus": false,
+          "nucleo": "Madrid",
+          "headsign": "Chamartín",
+          "from": {
+            "id": "35609",
+            "name": "Pinto",
+            "platform": "1",
+            "accessible": true
+          },
+          "to": {
+            "id": "18000",
+            "name": "Madrid Atocha Cercanías",
+            "platform": "4",
+            "accessible": true
+          },
+          "dep": "06:28",
+          "arr": "06:49",
+          "depSched": "06:28",
+          "arrSched": "06:49",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 21,
+          "km": 19,
+          "co2kg": 0.08,
+          "stops": [
+            {
+              "name": "Getafe Industrial",
+              "time": "06:34"
+            },
+            {
+              "name": "El Casar",
+              "time": "06:37"
+            },
+            {
+              "name": "Villaverde Alto",
+              "time": "06:41"
+            },
+            {
+              "name": "Puente Alcocer",
+              "time": "06:43"
+            },
+            {
+              "name": "Villaverde Bajo",
+              "time": "06:45"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "not_started",
+            "text": "Sale en hora de Pinto"
+          },
+          "alerts": [
+            {
+              "station": "Pinto",
+              "kind": "accesibilidad",
+              "text": "Ascensor 1, vía 1, sentido Atocha: fuera de servicio."
+            }
+          ],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "transfer",
+          "station": "Madrid Atocha Cercanías",
+          "toStation": "Madrid Puerta de Atocha",
+          "walkMin": 4,
+          "availableMin": 20,
+          "minRequiredMin": 20,
+          "risk": false,
+          "text": "Andar 4 min hasta Puerta de Atocha · 20 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "AVE",
+          "line": null,
+          "color": null,
+          "train": "5051",
+          "label": "AVE 5051",
+          "isBus": false,
+          "nucleo": null,
+          "headsign": "València Joaquín Sorolla",
+          "from": {
+            "id": "60000",
+            "name": "Madrid Puerta de Atocha",
+            "platform": null,
+            "accessible": true
+          },
+          "to": {
+            "id": "03216",
+            "name": "València Joaquín Sorolla",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "07:10",
+          "arr": "08:58",
+          "depSched": "07:10",
+          "arrSched": "08:58",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 108,
+          "km": 300,
+          "co2kg": 1.2,
+          "stops": [
+            {
+              "name": "Cuenca Fernando Zóbel",
+              "time": "08:05"
+            },
+            {
+              "name": "Requena-Utiel",
+              "time": "08:33"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "not_started",
+            "text": "Previsto en hora"
+          },
+          "alerts": [],
+          "fareFamily": "AVE_LD",
+          "combinado": false
+        },
+        {
+          "kind": "transfer",
+          "station": "València Joaquín Sorolla",
+          "toStation": "València Nord",
+          "walkMin": 12,
+          "availableMin": 22,
+          "minRequiredMin": 15,
+          "risk": false,
+          "text": "Andar 12 min hasta València Nord · 22 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#2E8FD0",
+          "train": "28102",
+          "label": "Cercanías C3 · 28102",
+          "isBus": false,
+          "nucleo": "València",
+          "headsign": "Castelló",
+          "from": {
+            "id": "65000",
+            "name": "València Nord",
+            "platform": null,
+            "accessible": true
+          },
+          "to": {
+            "id": "65311",
+            "name": "Albuixech",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "09:20",
+          "arr": "09:38",
+          "depSched": "09:20",
+          "arrSched": "09:38",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 18,
+          "km": 12,
+          "co2kg": 0.05,
+          "stops": [
+            {
+              "name": "València Cabanyal",
+              "time": "09:26"
+            },
+            {
+              "name": "Roca-Cúper",
+              "time": "09:31"
+            },
+            {
+              "name": "Albuixech Pol. Ind.",
+              "time": "09:35"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "none",
+            "text": "Sin datos en vivo todavía"
+          },
+          "alerts": [],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "egress",
+          "mode": "WALK",
+          "from": "Albuixech",
+          "to": "Ayuntamiento de Albuixech",
+          "dep": "09:38",
+          "arr": "09:46",
+          "minutes": 8,
+          "km": 0.6,
+          "lines": [],
+          "text": "8 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Estaci%C3%B3n%20de%20Albuixech&destination=Ayuntamiento%20de%20Albuixech%2C%20Albuixech&travelmode=walking",
+          "co2kg": 0,
+          "bikeAlt": {
+            "system": "Valenbisi",
+            "pickup": {
+              "name": "Albuixech - Estació",
+              "bikes": 7,
+              "walkMin": 1
+            },
+            "dropoff": {
+              "name": "Albuixech - Ajuntament",
+              "docks": 9,
+              "walkMin": 1
+            },
+            "rideMin": 4,
+            "minutes": 6,
+            "live": true,
+            "at": "10:42"
+          }
+        }
+      ],
+      "bikesAtStations": {
+        "first": {
+          "system": "BiciMAD",
+          "name": "Estación de Pinto",
+          "bikes": 4,
+          "docks": 10,
+          "distanceM": 180
+        },
+        "last": {
+          "system": "Valenbisi",
+          "name": "Albuixech - Estació",
+          "bikes": 9,
+          "docks": 3,
+          "distanceM": 120
+        }
+      }
+    },
+    {
+      "id": "j2",
+      "dep": "07:12",
+      "arr": "10:46",
+      "depDate": "2026-12-14",
+      "arrDate": "2026-12-14",
+      "durationMin": 214,
+      "durationText": "3 h 34 min",
+      "trains": 3,
+      "transfers": 2,
+      "hasBus": false,
+      "accessible": true,
+      "status": "risk",
+      "statusText": "Transbordo en peligro en València",
+      "bookable": true,
+      "km": 333,
+      "co2kg": 1.3,
+      "co2Text": "1,3 kg",
+      "carCo2kg": 36.3,
+      "co2SavedPct": 96,
+      "priceFrom": 52.6,
+      "combinado": {
+        "applies": true,
+        "text": "Combinado Cercanías incluido: el Cercanías va gratis con tu AVE."
+      },
+      "fares": [
+        {
+          "id": "basico",
+          "label": "Básico",
+          "total": 52.6,
+          "conditions": "Sin cambios ni anulaciones. Asiento asignado. Equipaje: 1 maleta y bulto de mano.",
+          "lines": [
+            {
+              "label": "AVE 5071 Puerta de Atocha → València",
+              "amount": 52.6
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "elige",
+          "label": "Elige",
+          "total": 71.01,
+          "conditions": "Cambio 10 €. Anulación con 30 % de gastos. Elección de asiento.",
+          "lines": [
+            {
+              "label": "AVE 5071 Puerta de Atocha → València",
+              "amount": 71.01
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "premium",
+          "label": "Prémium",
+          "total": 120.98,
+          "conditions": "Cambios y anulación gratis. Asiento en clase Prémium, acceso a sala y comida a bordo.",
+          "lines": [
+            {
+              "label": "AVE 5071 Puerta de Atocha → València",
+              "amount": 120.98
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        }
+      ],
+      "punctuality": [
+        "AVE 5071: 50 % si llega ≥60 min tarde, 100 % si >90 min (orientativo)."
+      ],
+      "todayText": "Hoy: el Cercanías no sale en el buscador de venta; tendrías que comprar 3 billetes por separado.",
+      "legs": [
+        {
+          "kind": "access",
+          "mode": "WALK",
+          "from": "Plaza de la Constitución, Pinto",
+          "to": "Pinto",
+          "dep": "07:12",
+          "arr": "07:24",
+          "minutes": 12,
+          "km": 0.9,
+          "lines": [],
+          "text": "12 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Plaza%20de%20la%20Constituci%C3%B3n%2C%20Pinto%2C%20Pinto&destination=Estaci%C3%B3n%20de%20Pinto&travelmode=walking",
+          "co2kg": 0
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#D9822B",
+          "train": "25456",
+          "label": "Cercanías C3 · 25456",
+          "isBus": false,
+          "nucleo": "Madrid",
+          "headsign": "Chamartín",
+          "from": {
+            "id": "35609",
+            "name": "Pinto",
+            "platform": "1",
+            "accessible": true
+          },
+          "to": {
+            "id": "18000",
+            "name": "Madrid Atocha Cercanías",
+            "platform": "4",
+            "accessible": true
+          },
+          "dep": "07:28",
+          "arr": "07:49",
+          "depSched": "07:28",
+          "arrSched": "07:49",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 21,
+          "km": 19,
+          "co2kg": 0.08,
+          "stops": [
+            {
+              "name": "Getafe Industrial",
+              "time": "07:34"
+            },
+            {
+              "name": "El Casar",
+              "time": "07:37"
+            },
+            {
+              "name": "Villaverde Alto",
+              "time": "07:41"
+            },
+            {
+              "name": "Puente Alcocer",
+              "time": "07:43"
+            },
+            {
+              "name": "Villaverde Bajo",
+              "time": "07:45"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "not_started",
+            "text": "Sale en hora de Pinto"
+          },
+          "alerts": [
+            {
+              "station": "Pinto",
+              "kind": "accesibilidad",
+              "text": "Ascensor 1, vía 1, sentido Atocha: fuera de servicio."
+            }
+          ],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "transfer",
+          "station": "Madrid Atocha Cercanías",
+          "toStation": "Madrid Puerta de Atocha",
+          "walkMin": 4,
+          "availableMin": 20,
+          "minRequiredMin": 20,
+          "risk": false,
+          "text": "Andar 4 min hasta Puerta de Atocha · 20 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "AVE",
+          "line": null,
+          "color": null,
+          "train": "5071",
+          "label": "AVE 5071",
+          "isBus": false,
+          "nucleo": null,
+          "headsign": "València Joaquín Sorolla",
+          "from": {
+            "id": "60000",
+            "name": "Madrid Puerta de Atocha",
+            "platform": "3",
+            "accessible": true
+          },
+          "to": {
+            "id": "03216",
+            "name": "València Joaquín Sorolla",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "08:24",
+          "arr": "10:12",
+          "depSched": "08:10",
+          "arrSched": "09:58",
+          "depDate": "2026-12-14",
+          "delayMin": 14,
+          "canceled": false,
+          "minutes": 108,
+          "km": 300,
+          "co2kg": 1.2,
+          "stops": [
+            {
+              "name": "Cuenca Fernando Zóbel",
+              "time": "09:19"
+            },
+            {
+              "name": "Requena-Utiel",
+              "time": "09:47"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "running",
+            "text": "Entre Cuenca y Requena, +14 min (10:41)"
+          },
+          "alerts": [],
+          "fareFamily": "AVE_LD",
+          "combinado": false
+        },
+        {
+          "kind": "transfer",
+          "station": "València Joaquín Sorolla",
+          "toStation": "València Nord",
+          "walkMin": 12,
+          "availableMin": 8,
+          "minRequiredMin": 15,
+          "risk": true,
+          "text": "Andar 12 min hasta València Nord · 8 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#2E8FD0",
+          "train": "28126",
+          "label": "Cercanías C3 · 28126",
+          "isBus": false,
+          "nucleo": "València",
+          "headsign": "Castelló",
+          "from": {
+            "id": "65000",
+            "name": "València Nord",
+            "platform": null,
+            "accessible": true
+          },
+          "to": {
+            "id": "65311",
+            "name": "Albuixech",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "10:20",
+          "arr": "10:38",
+          "depSched": "10:20",
+          "arrSched": "10:38",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 18,
+          "km": 12,
+          "co2kg": 0.05,
+          "stops": [
+            {
+              "name": "València Cabanyal",
+              "time": "10:26"
+            },
+            {
+              "name": "Roca-Cúper",
+              "time": "10:31"
+            },
+            {
+              "name": "Albuixech Pol. Ind.",
+              "time": "10:35"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "none",
+            "text": "Sin datos en vivo todavía"
+          },
+          "alerts": [],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "egress",
+          "mode": "WALK",
+          "from": "Albuixech",
+          "to": "Ayuntamiento de Albuixech",
+          "dep": "10:38",
+          "arr": "10:46",
+          "minutes": 8,
+          "km": 0.6,
+          "lines": [],
+          "text": "8 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Estaci%C3%B3n%20de%20Albuixech&destination=Ayuntamiento%20de%20Albuixech%2C%20Albuixech&travelmode=walking",
+          "co2kg": 0
+        }
+      ],
+      "bikesAtStations": {
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "id": "j3",
+      "dep": "08:42",
+      "arr": "12:12",
+      "depDate": "2026-12-14",
+      "arrDate": "2026-12-14",
+      "durationMin": 210,
+      "durationText": "3 h 30 min",
+      "trains": 3,
+      "transfers": 2,
+      "hasBus": true,
+      "accessible": false,
+      "status": "delayed",
+      "statusText": "AVE 5101 +4 min",
+      "bookable": true,
+      "km": 333,
+      "co2kg": 1.3,
+      "co2Text": "1,3 kg",
+      "carCo2kg": 36.3,
+      "co2SavedPct": 96,
+      "priceFrom": 38.9,
+      "combinado": {
+        "applies": true,
+        "text": "Combinado Cercanías incluido: el Cercanías va gratis con tu AVE."
+      },
+      "fares": [
+        {
+          "id": "basico",
+          "label": "Básico",
+          "total": 38.9,
+          "conditions": "Sin cambios ni anulaciones. Asiento asignado. Equipaje: 1 maleta y bulto de mano.",
+          "lines": [
+            {
+              "label": "AVE 5101 Puerta de Atocha → València",
+              "amount": 38.9
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "elige",
+          "label": "Elige",
+          "total": 52.52,
+          "conditions": "Cambio 10 €. Anulación con 30 % de gastos. Elección de asiento.",
+          "lines": [
+            {
+              "label": "AVE 5101 Puerta de Atocha → València",
+              "amount": 52.52
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "premium",
+          "label": "Prémium",
+          "total": 89.47,
+          "conditions": "Cambios y anulación gratis. Asiento en clase Prémium, acceso a sala y comida a bordo.",
+          "lines": [
+            {
+              "label": "AVE 5101 Puerta de Atocha → València",
+              "amount": 89.47
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        }
+      ],
+      "punctuality": [
+        "AVE 5101: 50 % si llega ≥60 min tarde, 100 % si >90 min (orientativo)."
+      ],
+      "todayText": "Hoy: el Cercanías no sale en el buscador de venta; tendrías que comprar 3 billetes por separado.",
+      "legs": [
+        {
+          "kind": "access",
+          "mode": "WALK",
+          "from": "Plaza de la Constitución, Pinto",
+          "to": "Pinto",
+          "dep": "08:42",
+          "arr": "08:54",
+          "minutes": 12,
+          "km": 0.9,
+          "lines": [],
+          "text": "12 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Plaza%20de%20la%20Constituci%C3%B3n%2C%20Pinto%2C%20Pinto&destination=Estaci%C3%B3n%20de%20Pinto&travelmode=walking",
+          "co2kg": 0
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#D9822B",
+          "train": "25480",
+          "label": "Cercanías C3 · 25480",
+          "isBus": false,
+          "nucleo": "Madrid",
+          "headsign": "Chamartín",
+          "from": {
+            "id": "35609",
+            "name": "Pinto",
+            "platform": "1",
+            "accessible": true
+          },
+          "to": {
+            "id": "18000",
+            "name": "Madrid Atocha Cercanías",
+            "platform": "4",
+            "accessible": true
+          },
+          "dep": "08:58",
+          "arr": "09:19",
+          "depSched": "08:58",
+          "arrSched": "09:19",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 21,
+          "km": 19,
+          "co2kg": 0.08,
+          "stops": [
+            {
+              "name": "Getafe Industrial",
+              "time": "09:04"
+            },
+            {
+              "name": "El Casar",
+              "time": "09:07"
+            },
+            {
+              "name": "Villaverde Alto",
+              "time": "09:11"
+            },
+            {
+              "name": "Puente Alcocer",
+              "time": "09:13"
+            },
+            {
+              "name": "Villaverde Bajo",
+              "time": "09:15"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "not_started",
+            "text": "Sale en hora de Pinto"
+          },
+          "alerts": [
+            {
+              "station": "Pinto",
+              "kind": "accesibilidad",
+              "text": "Ascensor 1, vía 1, sentido Atocha: fuera de servicio."
+            }
+          ],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "transfer",
+          "station": "Madrid Atocha Cercanías",
+          "toStation": "Madrid Puerta de Atocha",
+          "walkMin": 4,
+          "availableMin": 20,
+          "minRequiredMin": 20,
+          "risk": false,
+          "text": "Andar 4 min hasta Puerta de Atocha · 20 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "AVE",
+          "line": null,
+          "color": null,
+          "train": "5101",
+          "label": "AVE 5101",
+          "isBus": false,
+          "nucleo": null,
+          "headsign": "València Joaquín Sorolla",
+          "from": {
+            "id": "60000",
+            "name": "Madrid Puerta de Atocha",
+            "platform": "3",
+            "accessible": true
+          },
+          "to": {
+            "id": "03216",
+            "name": "València Joaquín Sorolla",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "09:44",
+          "arr": "11:32",
+          "depSched": "09:40",
+          "arrSched": "11:28",
+          "depDate": "2026-12-14",
+          "delayMin": 4,
+          "canceled": false,
+          "minutes": 108,
+          "km": 300,
+          "co2kg": 1.2,
+          "stops": [
+            {
+              "name": "Cuenca Fernando Zóbel",
+              "time": "10:39"
+            },
+            {
+              "name": "Requena-Utiel",
+              "time": "11:07"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "running",
+            "text": "Entre Cuenca y Requena, +4 min (10:41)"
+          },
+          "alerts": [],
+          "fareFamily": "AVE_LD",
+          "combinado": false
+        },
+        {
+          "kind": "transfer",
+          "station": "València Joaquín Sorolla",
+          "toStation": "València Nord",
+          "walkMin": 12,
+          "availableMin": 19,
+          "minRequiredMin": 15,
+          "risk": false,
+          "text": "Andar 12 min hasta València Nord · 19 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#2E8FD0",
+          "train": "28150",
+          "label": "Bus sustitutorio C3 · 28150",
+          "isBus": true,
+          "nucleo": "València",
+          "headsign": "Castelló",
+          "from": {
+            "id": "65000",
+            "name": "València Nord",
+            "platform": null,
+            "accessible": true
+          },
+          "to": {
+            "id": "65311",
+            "name": "Albuixech",
+            "platform": null,
+            "accessible": false
+          },
+          "dep": "11:35",
+          "arr": "12:03",
+          "depSched": "11:35",
+          "arrSched": "12:03",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 28,
+          "km": 12,
+          "co2kg": 0.05,
+          "stops": [
+            {
+              "name": "València Cabanyal",
+              "time": "11:46"
+            }
+          ],
+          "accessible": false,
+          "live": null,
+          "alerts": [
+            {
+              "station": "València Nord",
+              "kind": "bus",
+              "text": "Por obras, el tramo València Nord – Albuixech se hace en autobús. Parada en la calle Bailén, salida principal."
+            }
+          ],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "egress",
+          "mode": "BIKE",
+          "from": "Albuixech",
+          "to": "Ayuntamiento de Albuixech",
+          "dep": "12:03",
+          "arr": "12:12",
+          "minutes": 9,
+          "km": 0.6,
+          "lines": [],
+          "text": "Valenbisi · 4 min en bici (+5 min andando)",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Estaci%C3%B3n%20de%20Albuixech&destination=Ayuntamiento%20de%20Albuixech%2C%20Albuixech&travelmode=walking",
+          "co2kg": 0,
+          "bike": {
+            "system": "Valenbisi",
+            "pickup": {
+              "name": "Albuixech - Estació",
+              "bikes": 3,
+              "walkMin": 2
+            },
+            "dropoff": {
+              "name": "Albuixech - Ajuntament",
+              "docks": 12,
+              "walkMin": 3
+            },
+            "rideMin": 4,
+            "live": false,
+            "at": "10:42"
+          },
+          "bikeAlt": null
+        }
+      ],
+      "bikesAtStations": {
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "id": "j4",
+      "dep": "09:42",
+      "arr": "13:16",
+      "depDate": "2026-12-14",
+      "arrDate": "2026-12-14",
+      "durationMin": 214,
+      "durationText": "3 h 34 min",
+      "trains": 3,
+      "transfers": 2,
+      "hasBus": false,
+      "accessible": true,
+      "status": "canceled",
+      "statusText": "Cercanías C3 cancelado",
+      "bookable": false,
+      "km": 333,
+      "co2kg": 1.3,
+      "co2Text": "1,3 kg",
+      "carCo2kg": 36.3,
+      "co2SavedPct": 96,
+      "priceFrom": 44.8,
+      "combinado": {
+        "applies": true,
+        "text": "Combinado Cercanías incluido: el Cercanías va gratis con tu AVE."
+      },
+      "fares": [
+        {
+          "id": "basico",
+          "label": "Básico",
+          "total": 44.8,
+          "conditions": "Sin cambios ni anulaciones. Asiento asignado. Equipaje: 1 maleta y bulto de mano.",
+          "lines": [
+            {
+              "label": "AVE 5111 Puerta de Atocha → València",
+              "amount": 44.8
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "elige",
+          "label": "Elige",
+          "total": 60.48,
+          "conditions": "Cambio 10 €. Anulación con 30 % de gastos. Elección de asiento.",
+          "lines": [
+            {
+              "label": "AVE 5111 Puerta de Atocha → València",
+              "amount": 60.48
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        },
+        {
+          "id": "premium",
+          "label": "Prémium",
+          "total": 103.04,
+          "conditions": "Cambios y anulación gratis. Asiento en clase Prémium, acceso a sala y comida a bordo.",
+          "lines": [
+            {
+              "label": "AVE 5111 Puerta de Atocha → València",
+              "amount": 103.04
+            },
+            {
+              "label": "Cercanías C3 Madrid (Combinado)",
+              "amount": 0
+            },
+            {
+              "label": "Cercanías C3 València (Combinado)",
+              "amount": 0
+            }
+          ]
+        }
+      ],
+      "punctuality": [
+        "AVE 5111: 50 % si llega ≥60 min tarde, 100 % si >90 min (orientativo)."
+      ],
+      "todayText": "Hoy: el Cercanías no sale en el buscador de venta; tendrías que comprar 3 billetes por separado.",
+      "legs": [
+        {
+          "kind": "access",
+          "mode": "WALK",
+          "from": "Plaza de la Constitución, Pinto",
+          "to": "Pinto",
+          "dep": "09:42",
+          "arr": "09:54",
+          "minutes": 12,
+          "km": 0.9,
+          "lines": [],
+          "text": "12 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Plaza%20de%20la%20Constituci%C3%B3n%2C%20Pinto%2C%20Pinto&destination=Estaci%C3%B3n%20de%20Pinto&travelmode=walking",
+          "co2kg": 0
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#D9822B",
+          "train": "25504",
+          "label": "Cercanías C3 · 25504",
+          "isBus": false,
+          "nucleo": "Madrid",
+          "headsign": "Chamartín",
+          "from": {
+            "id": "35609",
+            "name": "Pinto",
+            "platform": "1",
+            "accessible": true
+          },
+          "to": {
+            "id": "18000",
+            "name": "Madrid Atocha Cercanías",
+            "platform": "4",
+            "accessible": true
+          },
+          "dep": "09:58",
+          "arr": "10:19",
+          "depSched": "09:58",
+          "arrSched": "10:19",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": true,
+          "minutes": 21,
+          "km": 19,
+          "co2kg": 0.08,
+          "stops": [
+            {
+              "name": "Getafe Industrial",
+              "time": "10:04"
+            },
+            {
+              "name": "El Casar",
+              "time": "10:07"
+            },
+            {
+              "name": "Villaverde Alto",
+              "time": "10:11"
+            },
+            {
+              "name": "Puente Alcocer",
+              "time": "10:13"
+            },
+            {
+              "name": "Villaverde Bajo",
+              "time": "10:15"
+            }
+          ],
+          "accessible": true,
+          "live": null,
+          "alerts": [
+            {
+              "station": "Pinto",
+              "kind": "cancelacion",
+              "text": "Tren 25504 cancelado por incidencia en la infraestructura."
+            },
+            {
+              "station": "Pinto",
+              "kind": "incidencia",
+              "text": "Circulación por vía única entre Pinto y Getafe Industrial."
+            }
+          ],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "transfer",
+          "station": "Madrid Atocha Cercanías",
+          "toStation": "Madrid Puerta de Atocha",
+          "walkMin": 4,
+          "availableMin": 20,
+          "minRequiredMin": 20,
+          "risk": false,
+          "text": "Andar 4 min hasta Puerta de Atocha · 20 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "AVE",
+          "line": null,
+          "color": null,
+          "train": "5111",
+          "label": "AVE 5111",
+          "isBus": false,
+          "nucleo": null,
+          "headsign": "València Joaquín Sorolla",
+          "from": {
+            "id": "60000",
+            "name": "Madrid Puerta de Atocha",
+            "platform": null,
+            "accessible": true
+          },
+          "to": {
+            "id": "03216",
+            "name": "València Joaquín Sorolla",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "10:40",
+          "arr": "12:28",
+          "depSched": "10:40",
+          "arrSched": "12:28",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 108,
+          "km": 300,
+          "co2kg": 1.2,
+          "stops": [
+            {
+              "name": "Cuenca Fernando Zóbel",
+              "time": "11:35"
+            },
+            {
+              "name": "Requena-Utiel",
+              "time": "12:03"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "not_started",
+            "text": "Previsto en hora"
+          },
+          "alerts": [],
+          "fareFamily": "AVE_LD",
+          "combinado": false
+        },
+        {
+          "kind": "transfer",
+          "station": "València Joaquín Sorolla",
+          "toStation": "València Nord",
+          "walkMin": 12,
+          "availableMin": 22,
+          "minRequiredMin": 15,
+          "risk": false,
+          "text": "Andar 12 min hasta València Nord · 22 min para cambiar"
+        },
+        {
+          "kind": "train",
+          "product": "Cercanías",
+          "line": "C3",
+          "color": "#2E8FD0",
+          "train": "28174",
+          "label": "Cercanías C3 · 28174",
+          "isBus": false,
+          "nucleo": "València",
+          "headsign": "Castelló",
+          "from": {
+            "id": "65000",
+            "name": "València Nord",
+            "platform": null,
+            "accessible": true
+          },
+          "to": {
+            "id": "65311",
+            "name": "Albuixech",
+            "platform": null,
+            "accessible": true
+          },
+          "dep": "12:50",
+          "arr": "13:08",
+          "depSched": "12:50",
+          "arrSched": "13:08",
+          "depDate": "2026-12-14",
+          "delayMin": 0,
+          "canceled": false,
+          "minutes": 18,
+          "km": 12,
+          "co2kg": 0.05,
+          "stops": [
+            {
+              "name": "València Cabanyal",
+              "time": "12:56"
+            },
+            {
+              "name": "Roca-Cúper",
+              "time": "13:01"
+            },
+            {
+              "name": "Albuixech Pol. Ind.",
+              "time": "13:05"
+            }
+          ],
+          "accessible": true,
+          "live": {
+            "state": "none",
+            "text": "Sin datos en vivo todavía"
+          },
+          "alerts": [],
+          "fareFamily": "CERCANIAS",
+          "combinado": true
+        },
+        {
+          "kind": "egress",
+          "mode": "WALK",
+          "from": "Albuixech",
+          "to": "Ayuntamiento de Albuixech",
+          "dep": "13:08",
+          "arr": "13:16",
+          "minutes": 8,
+          "km": 0.6,
+          "lines": [],
+          "text": "8 min andando",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Estaci%C3%B3n%20de%20Albuixech&destination=Ayuntamiento%20de%20Albuixech%2C%20Albuixech&travelmode=walking",
+          "co2kg": 0
+        }
+      ],
+      "bikesAtStations": {
+        "first": null,
+        "last": null
+      }
+    }
+  ],
+  "message": null
+}

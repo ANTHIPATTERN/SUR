@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enlaza · Tren puerta a puerta</title>
+  <meta name="description" content="Busca tu viaje en tren de puerta a puerta: Cercanías y Larga Distancia en una sola búsqueda y un solo billete.">
+  <meta name="theme-color" content="#F4F2EC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B5560'/%3E%3Cpath d='M9 21a5 5 0 0 1 0-10h6M23 11a5 5 0 0 1 0 10h-6' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="vendor/qrcode.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#app">Saltar al contenido</a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#/" aria-label="Enlaza, inicio">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path class="bm-a" d="M9 21a5 5 0 0 1 0-10h6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path class="bm-b" d="M23 11a5 5 0 0 1 0 10h-6" stroke="#ff9b80" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        <span class="brand-name">Enlaza</span>
+        <span class="brand-tag">tren puerta a puerta</span>
+      </a>
+      <span class="mock-flag" id="mock-flag" hidden>Datos de prueba</span>
+      <button type="button" class="link-btn" data-open-info>¿De dónde salen los datos?</button>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1">
+    <div class="loading" role="status"><span class="spinner"></span> Cargando…</div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span>Prototipo de demostración · Precios y compra simulados.</span>
+      <span>Datos: Renfe Data, CC BY 4.0 · Direcciones y trayectos: Google Maps.</span>
+      <button type="button" class="link-btn" data-open-info>¿De dónde salen los datos?</button>
+    </div>
+  </footer>
+
+  <dialog id="info" class="info" aria-labelledby="info-title">
+    <div class="info-head">
+      <h2 id="info-title">¿De dónde salen los datos?</h2>
+      <button type="button" class="info-close" data-close-info aria-label="Cerrar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="info-body">
+      <section class="info-sec conn" aria-labelledby="conn-title">
+        <h3 id="conn-title"><span class="dot" aria-hidden="true"></span>Qué conectamos</h3>
+        <p>Enlaza une en una sola búsqueda <strong>14 fuentes</strong> y <strong>4 reglas oficiales</strong>. Tiempo real: retrasos, posiciones, avisos y bicis. Los horarios se actualizan a diario; los precios y la compra son simulados.</p>
+
+        <h4>Servicios ferroviarios que se combinan</h4>
+        <ul>
+          <li><strong>Cercanías y Rodalies</strong>: 12 núcleos (Madrid, Barcelona, València, Sevilla, Málaga, Bilbao, Asturias, Cádiz, Murcia/Alicante, San Sebastián, Santander, Zaragoza…).</li>
+          <li><strong>Alta velocidad y larga distancia</strong>: AVE, AVE Internacional, Euromed, Avlo, Alvia, Intercity.</li>
+          <li><strong>Media distancia</strong>: Avant, Regional, Regional Exprés, Media Distancia.</li>
+          <li><strong>Autobuses sustitutorios</strong> por obras, publicados en el horario.</li>
+        </ul>
+
+        <h4>Para llegar a la estación y salir de ella</h4>
+        <p class="modes">A pie · bus · metro · tranvía · bici pública · coche o taxi.</p>
+
+        <h4>Fuentes de datos</h4>
+        <ol class="conn-list">
+          <li><span class="conn-n">1</span><div><strong>Horarios GTFS de Cercanías/Rodalies</strong> (Renfe Data, CC BY 4.0). Trenes, paradas y accesibilidad de estaciones y trenes; autobuses sustitutorios. <span class="ctag">Abierto, a diario</span></div></li>
+          <li><span class="conn-n">2</span><div><strong>Horarios GTFS de AVE, Larga y Media Distancia</strong> (Renfe Data, CC BY 4.0). Trenes y paradas de AV/LD/MD; tiempos de transbordo publicados. <span class="ctag">Abierto, a diario</span></div></li>
+          <li><span class="conn-n">3</span><div><strong>GTFS-RT · actualizaciones de Cercanías.</strong> Retrasos, cancelaciones y paradas suprimidas. <span class="ctag ctag-live">Tiempo real (20 s)</span></div></li>
+          <li><span class="conn-n">4</span><div><strong>GTFS-RT · posiciones de Cercanías.</strong> Dónde está el tren y en qué vía para. <span class="ctag ctag-live">Tiempo real</span></div></li>
+          <li><span class="conn-n">5</span><div><strong>GTFS-RT · avisos de Cercanías.</strong> Avisos de estación: ascensores, incidencias, obras. <span class="ctag ctag-live">Tiempo real</span></div></li>
+          <li><span class="conn-n">6</span><div><strong>GTFS-RT · actualizaciones de Larga Distancia.</strong> Retrasos, cancelaciones y paradas suprimidas de AVE/LD/MD. <span class="ctag ctag-live">Tiempo real</span></div></li>
+          <li><span class="conn-n">7</span><div><strong>Mapa de trenes de Larga Distancia (flota).</strong> Posición, estación anterior y siguiente, retraso y accesibilidad del tren. <span class="ctag ctag-live">Tiempo real</span></div></li>
+          <li><span class="conn-n">8</span><div><strong>Google Places</strong> (autocompletar y detalle). Buscar cualquier dirección o lugar de España. <span class="ctag">API</span></div></li>
+          <li><span class="conn-n">9</span><div><strong>Google Routes · matriz.</strong> Minutos de casa a cada estación cercana: a pie, transporte público, coche y bici. <span class="ctag">API</span></div></li>
+          <li><span class="conn-n">10</span><div><strong>Google Routes · rutas.</strong> Línea concreta de bus/metro/tranvía a la hora del tren, y el mismo viaje en coche. <span class="ctag">API</span></div></li>
+          <li><span class="conn-n">11</span><div><strong>Paseos entre estaciones</strong> (medidos con Google). 283 cambios a pie entre estaciones cercanas (p. ej. Joaquín Sorolla ↔ València Nord). <span class="ctag">Precalculado</span></div></li>
+          <li><span class="conn-n">12</span><div><strong>Bici pública (CityBikes).</strong> 77 sistemas en España (BiciMAD, Bicing, Valenbisi, Sevici, Bizi, Dbizi…): estaciones, bicis y anclajes libres. <span class="ctag ctag-live">Tiempo real</span></div></li>
+          <li><span class="conn-n">13</span><div><strong>Guía de viajes <i>in itinere</i> del MITECO.</strong> Factores de CO₂: tren, coche, bus, metro. <span class="ctag">Referencia</span></div></li>
+          <li><span class="conn-n">14</span><div><strong>Consulta manual de la web de venta actual.</strong> Gandia → Tortosa, «sin conexión disponible» (13/12). <span class="ctag">Puntual</span></div></li>
+        </ol>
+
+        <h4>Reglas oficiales que aplicamos</h4>
+        <ol>
+          <li><strong>Combinado Cercanías</strong>: Cercanías incluido con AVE, AVE Internacional, Euromed, Alvia e Intercity, de 4 h antes a 4 h después y un trayecto por núcleo.</li>
+          <li><strong>Compromiso de puntualidad</strong>: porcentaje de devolución por producto y minutos de retraso (orientativo).</li>
+          <li><strong>Tiempos mínimos de transbordo</strong>: 20/15 min para trenes con control de equipajes, 5 min para Regional y Cercanías. Si el horario oficial publica un tiempo mayor, se usa ese.</li>
+          <li><strong>Accesibilidad</strong>: estaciones y trenes marcados en el horario. Mandan los datos en vivo y los avisos de ascensor.</li>
+        </ol>
+
+        <h4>Lo que hacemos nosotros</h4>
+        <ul>
+          <li><strong>Planificador propio (RAPTOR)</strong> sobre los dos horarios a la vez: hasta 4 trenes, desde varias estaciones de origen hasta varias de destino.</li>
+          <li><strong>Simulado</strong>: los precios, las plazas, el pago y el billete con QR. En producción se conectarían al motor de tarifas y a la emisión de billetes.</li>
+        </ul>
+
+        <h4>Infraestructura</h4>
+        <p>Cloudflare Workers (API + web) y cero dependencias. Los horarios van en memoria; cada búsqueda calcula los trenes en 10–80 ms.</p>
+      </section>
+
+      <p class="info-lead">Resumen: <strong>horarios, retrasos de hoy y trayectos hasta la estación son reales; los precios, las plazas y la compra son simulados.</strong></p>
+
+      <section class="info-sec real">
+        <h3><span class="dot" aria-hidden="true"></span>Real · Renfe Data (abierto, CC BY 4.0)</h3>
+        <ul>
+          <li><strong>Horarios, trenes y paradas.</strong> GTFS de Cercanías y de AVE/Larga/Media Distancia publicados en abierto; los datos de esta versión se cargaron el <span data-built>—</span>. Cada tren que aparece existe en el horario publicado. Se pueden buscar viajes <span data-range>en las fechas que cubren los dos horarios</span>. Los autobuses de sustitución por obras que Renfe publica en el GTFS salen como «Bus sustitutorio».</li>
+          <li><strong>Retrasos, cancelaciones y avisos en tiempo real</strong> (GTFS-RT · Renfe Data), solo si buscas un viaje para hoy. El servidor los consulta al buscar (con una caché de 20 s); la pantalla muestra la hora de esa consulta y no se actualiza sola. Los trenes cancelados se marcan y no se pueden comprar, las paradas suprimidas no se usan y el retraso actual entra en el cálculo de los transbordos.</li>
+          <li><strong>Dónde está tu tren ahora y la vía</strong> (posiciones GTFS-RT de Cercanías y el mapa de trenes de Larga Distancia). La vía solo aparece cuando se anuncia para tu estación.</li>
+          <li><strong>Accesibilidad</strong> de estaciones y trenes (♿), tal como se publica en el GTFS. El filtro «Solo viajes accesibles» exige que todas las estaciones y trenes del viaje estén marcados como accesibles.</li>
+          <li><strong>Tiempos mínimos de transbordo del GTFS oficial</strong> entre estaciones. Nunca se usa menos.</li>
+          <li><strong>Compromiso de puntualidad</strong> de cada tren (devolución según minutos de retraso), de renfe.com. Si hoy un tren va con retraso, indica el porcentaje orientativo que prevé ese compromiso (hay excepciones).</li>
+          <li><strong>Reglas del Combinado Cercanías</strong>, según las condiciones oficiales: con AVE, AVE Internacional, Euromed, Alvia e Intercity, en una ventana de 4 h.</li>
+          <li><strong>Gandia → Tortosa en la web de venta actual</strong>, consultada a mano: «sin conexión disponible». Es una consulta puntual, no automática.</li>
+        </ul>
+      </section>
+
+      <section class="info-sec real">
+        <h3><span class="dot" aria-hidden="true"></span>Real · Google Maps</h3>
+        <ul>
+          <li><strong>Direcciones</strong> en origen y destino (Google Places).</li>
+          <li><strong>Trayecto de tu casa a la estación y de la estación al destino</strong>: minutos a pie, en transporte público o en coche calculados por Google Routes para las estaciones cercanas. En transporte público, Google comprueba la línea y la hora concreta para llegar a cada tren (si no responde, se queda la duración típica). Cada tramo tiene un enlace para abrirlo en Google Maps.</li>
+          <li><strong>Líneas de bus, metro o tranvía</strong> que Google propone para ir a la estación cuando no se puede ir andando.</li>
+          <li><strong>El mismo viaje en coche</strong> (tiempo y kilómetros por carretera), para compararlo con el tren.</li>
+          <li><strong>Paseos entre estaciones cercanas</strong> (por ejemplo, Joaquín Sorolla ↔ València Nord): medidos a pie por calle, más 3 min para entrar y salir de las estaciones.</li>
+          <li>Google <strong>no</strong> calcula los trenes: eso lo hace nuestro planificador con los horarios oficiales.</li>
+        </ul>
+      </section>
+
+      <section class="info-sec est">
+        <h3><span class="dot" aria-hidden="true"></span>Estimado por nosotros</h3>
+        <ul>
+          <li><strong>Margen mínimo en cada transbordo.</strong> 20 min para subir a AVE, Alvia y similares en estaciones grandes (Chamartín, Atocha, Sants, Joaquín Sorolla…), 15 min en el resto y 5 min para Regional y Cercanías. Al llegar desde una dirección se aplica el mismo margen.</li>
+          <li><strong>Cómo llegas a la estación:</strong> a pie si son 20 min o menos; si no, transporte público salvo que tarde más de 25 min que el coche; si no, coche o taxi + 5 min para dejarlo.</li>
+          <li><strong>El retraso de un tren se aplica desde su próxima parada hasta el final</strong> (el tiempo real solo publica el de la próxima parada) y nunca lo adelantamos.</li>
+          <li><strong>Accesibilidad:</strong> el ♿ del GTFS describe estación y tren. Si hoy el tiempo real indica que el tren no es accesible, o un aviso de ascensor o accesibilidad que identificamos en una estación del viaje, quitamos el sello de «accesible». No podemos garantizar que detectemos todos los avisos.</li>
+          <li><strong>CO₂ de cada viaje</strong>: kilómetros × factores de la guía de MITECO (tren 0,004 kg CO₂/viajero·km, dato del operador 2023; coche 0,099 kg/km conduciendo solo; bus 0,048). Los km del tren se miden entre paradas en línea recta, así que se quedan algo cortos.</li>
+          <li><strong>Instrucciones de cómo hacer el cambio</strong> («lanzadera gratuita»…), escritas a mano para unas pocas estaciones.</li>
+          <li><strong>Comparación «sin Cercanías»</strong>: nuestros mismos horarios quitando el Cercanías (salvo Gandia → Tortosa, que es real).</li>
+        </ul>
+      </section>
+
+      <section class="info-sec sim">
+        <h3><span class="dot" aria-hidden="true"></span>Simulado</h3>
+        <ul>
+          <li><strong>Todos los precios.</strong> Las tarifas no se publican como datos abiertos y Google no las da para estos trenes; no las hemos cargado. En Cercanías usamos tramos por kilómetros (no zonas reales). En AVLO, Avant y Regional, una fórmula por km. En Básico, Elige y Prémium, un precio base con Elige ×1,35 y Prémium ×2,3.</li>
+          <li><strong>Plazas disponibles.</strong> Pueden salir trenes que en realidad estén llenos.</li>
+          <li><strong>Viajeros, pago y billete.</strong> Sin pasarela de pago. El localizador, el coche, la plaza y el QR son ficticios y el billete no tiene validez.</li>
+          <li><strong>El billete único para cualquier combinación con Cercanías</strong> es nuestra propuesta. Ya existen el Billete Integrado y el Combinado Cercanías para algunos casos; la idea es extenderlo y venderlo desde una sola búsqueda.</li>
+        </ul>
+      </section>
+
+      <section class="info-sec next">
+        <h3><span class="dot" aria-hidden="true"></span>Qué haría falta para una versión real</h3>
+        <ul>
+          <li><strong>Precios y plazas:</strong> la API interna de venta del operador.</li>
+          <li><strong>Emisión del billete único</strong> con un mismo localizador para Cercanías y Larga Distancia.</li>
+          <li><strong>Transbordos:</strong> tiempos mínimos validados estación por estación por el operador y el gestor de la infraestructura.</li>
+          <li><strong>Tiempo real completo:</strong> previsión por parada (hoy solo hay la próxima) y avisos también de Larga Distancia.</li>
+          <li><strong>Enlace protegido:</strong> recolocar automáticamente si un retraso hace perder el transbordo.</li>
+        </ul>
+      </section>
+
+      <p class="info-foot">Cómo funciona por dentro: un servidor propio carga los horarios en memoria y calcula los viajes con un planificador (RAPTOR); el cálculo de trenes tarda décimas de segundo y, con direcciones, la respuesta completa suele tardar 1–2 s por las consultas a Google. Solo llama fuera para el tiempo real de Renfe y, si usas una dirección, a Google Maps.</p>
+    </div>
+  </dialog>
+</body>
+</html>

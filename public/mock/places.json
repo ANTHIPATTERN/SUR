@@ -1,0 +1,32 @@
+[
+  {
+    "id": "place:ChIJmockPinto",
+    "label": "Plaza de la Constitución",
+    "sub": "Pinto, Madrid, España",
+    "kind": "place"
+  },
+  {
+    "id": "place:ChIJmockPintoCalle",
+    "label": "Calle de la Constitución",
+    "sub": "Pinto, Madrid, España",
+    "kind": "place"
+  },
+  {
+    "id": "place:ChIJmockAlbuixech",
+    "label": "Ayuntamiento de Albuixech",
+    "sub": "Albuixech, Valencia, España",
+    "kind": "place"
+  },
+  {
+    "id": "place:ChIJmockSol",
+    "label": "Puerta del Sol",
+    "sub": "Madrid, España",
+    "kind": "place"
+  },
+  {
+    "id": "place:ChIJmockValencia",
+    "label": "Plaza del Ayuntamiento",
+    "sub": "València, Valencia, España",
+    "kind": "place"
+  }
+]

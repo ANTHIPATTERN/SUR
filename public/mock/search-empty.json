@@ -1,0 +1,35 @@
+{
+  "query": {
+    "from": {
+      "label": "Plaza de la Constitución, Pinto",
+      "kind": "place",
+      "lat": 40.2416,
+      "lon": -3.6995
+    },
+    "to": {
+      "label": "Ayuntamiento de Albuixech",
+      "kind": "place",
+      "lat": 39.5436,
+      "lon": -0.3234
+    },
+    "date": "2026-12-14",
+    "time": null,
+    "isToday": true,
+    "accessible": false
+  },
+  "car": null,
+  "today": {
+    "kind": "none",
+    "count": 0,
+    "text": ""
+  },
+  "realtime": {
+    "used": true,
+    "at": "10:42:05",
+    "stale": false,
+    "error": null
+  },
+  "nextTime": null,
+  "journeys": [],
+  "message": "No hay trenes entre estos puntos para la fecha elegida. Prueba otro día o sal más temprano."
+}
